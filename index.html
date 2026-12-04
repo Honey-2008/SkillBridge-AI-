@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SkillBridge AI helps CSE and CSE (AI) students assess and improve technical skills.">
+  <title>SkillBridge AI | Technical Skill Assessment</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">S</span> SkillBridge <span class="accent">AI</span></a>
+    <nav><a href="#skills">Skills</a><a href="#assessment">Quiz</a><a href="#future">Future</a></nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">BUILT FOR CSE & CSE (AI) STUDENTS</p>
+        <h1>Turn your skills into <span class="accent">career confidence.</span></h1>
+        <p class="hero-text">Choose a technical subject, test your knowledge and understand what to learn next.</p>
+        <a class="primary-link" href="#assessment">Start skill assessment <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero-card">
+        <div class="hero-card-top"><span class="status-dot"></span> YOUR LEARNING JOURNEY</div>
+        <div class="progress-line"><span></span></div>
+        <div class="hero-stat"><strong>5</strong><span>Technical skill areas</span></div>
+        <div class="hero-stat"><strong>10</strong><span>Questions in each quiz</span></div>
+        <div class="hero-stat"><strong>A–D</strong><span>Instant performance grade</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="section-heading">
+        <div><p class="eyebrow">LEARN • PRACTISE • IMPROVE</p><h2>Explore technical skills</h2></div>
+        <p>Focused on core subjects for Computer Science and AI students.</p>
+      </div>
+      <div class="skill-grid">
+        <article class="skill-card"><span class="skill-icon">⌘</span><h3>Programming</h3><p>C, Java, Python and programming fundamentals.</p></article>
+        <article class="skill-card"><span class="skill-icon">▦</span><h3>Web Development</h3><p>HTML, CSS, JavaScript and web concepts.</p></article>
+        <article class="skill-card"><span class="skill-icon">◈</span><h3>CS Fundamentals</h3><p>DSA, OOP, DBMS, OS and networks.</p></article>
+        <article class="skill-card"><span class="skill-icon">✳</span><h3>Artificial Intelligence</h3><p>AI, machine learning, deep learning and NLP.</p></article>
+        <article class="skill-card"><span class="skill-icon">▤</span><h3>Data Skills</h3><p>SQL, data analysis and data visualisation.</p></article>
+      </div>
+    </section>
+
+    <section class="section assessment-section" id="assessment">
+      <div class="section-heading">
+        <div><p class="eyebrow">KNOW YOUR LEVEL</p><h2>Skill assessment quiz</h2></div>
+        <p>Answer all questions and submit to receive your score and grade.</p>
+      </div>
+      <div class="quiz-panel">
+        <div class="quiz-controls">
+          <label for="skillSelect">Choose a skill
+            <select id="skillSelect">
+              <option value="Java">Java</option>
+              <option value="Python">Python</option>
+              <option value="SQL">SQL</option>
+              <option value="DSA">Data Structures & Algorithms</option>
+              <option value="AI">Artificial Intelligence</option>
+            </select>
+          </label>
+          <div class="quiz-meta"><span id="questionCount">10 questions</span><span>•</span><span>MCQ assessment</span></div>
+        </div>
+        <div id="quizArea" aria-live="polite"></div>
+        <div class="quiz-actions">
+          <button id="submitBtn" class="primary-button">Submit answers</button>
+          <button id="retakeBtn" class="secondary-button" hidden>Retake quiz</button>
+        </div>
+        <div id="resultArea" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section future-section" id="future">
+      <p class="eyebrow">OUR ROADMAP</p>
+      <h2>The future of SkillBridge AI</h2>
+      <p class="future-intro">SkillBridge AI can grow from a simple quiz website into a broader technical learning and career-readiness platform.</p>
+      <div class="roadmap">
+        <article><span>01</span><div><h3>Personalised learning paths</h3><p>Suggest topics and practice plans based on a student's quiz results.</p><small>Planned upgrade</small></div></article>
+        <article><span>02</span><div><h3>More subjects and question banks</h3><p>Add C++, JavaScript, React, operating systems, computer networks and more questions.</p><small>Planned upgrade</small></div></article>
+        <article><span>03</span><div><h3>Progress dashboard</h3><p>Track scores over time, identify strengths and highlight topics that need practice.</p><small>Planned upgrade</small></div></article>
+        <article><span>04</span><div><h3>AI-powered recommendations</h3><p>Connect a secure AI service to provide richer explanations and personalised study suggestions.</p><small>Planned upgrade</small></div></article>
+        <article><span>05</span><div><h3>Career preparation</h3><p>Add coding challenges, project guidance, interview practice and role-based skill checklists.</p><small>Planned upgrade</small></div></article>
+      </div>
+      <p class="roadmap-note">These are future development ideas, not features currently active in this demo.</p>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-mark">S</span> SkillBridge <span class="accent">AI</span></a><p>Learn consistently. Build skills. Keep improving.</p><small>Student project demo • HTML, CSS and JavaScript</small></footer>
+  <script src="script.js"></script>
+</body>
+</html>
